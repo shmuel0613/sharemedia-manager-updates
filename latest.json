@@ -1,7 +1,7 @@
 {
- "version": 8,
+ "version": 9,
  "patch": "SMPatch.zip",
- "sha256": "ffb55f6f59e7b741ea4a113981147b73b6b11ffbee7a51b21961429c5bdb4d0e",
- "sig": "17fba1f9889b7fb33d55c6a7ec883cc762fd8452fc098e9b0213780dd1eee66958d4a76d4aaba3bd61287a187b0c2436b0809c3a2427e3df15e4decc7b0dbb01",
- "notes": "Posting Agent now reads the Outlook approval emails: keeps clearly approved replies, matches each to the right client, schedules it on that client's page. New: Settings > Posts > Where approved posts come from; 'Also known as' field on each client."
+ "sha256": "15867bf092258d2a0cfe046cfb4cac5a6cc58c40bd6579fc1fad2ee7582ac52c",
+ "sig": "98214bc1b4057da1289f088b2d9fcbbd4af90d1afb2d8c397a3fcc1ebed937af46986655c75b2e1fbdaa20e09dda596c2655d6239a593003a969fbeb0430fe08",
+ "notes": "Connections: when LinkedIn asks for a person's email to connect, the agent closes the pop-up, skips that person and carries on (it no longer gets stuck). Posting: reads the picture from the original email's attachment, removes the link card, tags @Company from LinkedIn's list, attaches the picture; approval replies are judged on the first line ([EXTERNAL SENDER] banners and side comments ignored)."
 }
