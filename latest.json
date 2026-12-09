@@ -1,7 +1,7 @@
 {
- "version": 9,
+ "version": 10,
  "patch": "SMPatch.zip",
- "sha256": "15867bf092258d2a0cfe046cfb4cac5a6cc58c40bd6579fc1fad2ee7582ac52c",
- "sig": "98214bc1b4057da1289f088b2d9fcbbd4af90d1afb2d8c397a3fcc1ebed937af46986655c75b2e1fbdaa20e09dda596c2655d6239a593003a969fbeb0430fe08",
- "notes": "Connections: when LinkedIn asks for a person's email to connect, the agent closes the pop-up, skips that person and carries on (it no longer gets stuck). Posting: reads the picture from the original email's attachment, removes the link card, tags @Company from LinkedIn's list, attaches the picture; approval replies are judged on the first line ([EXTERNAL SENDER] banners and side comments ignored)."
+ "sha256": "8c423396171b2604a12fc56622d41ae029caa662863da7211f1bf160dfe86103",
+ "sig": "bec0eacf3bb1a42daf0bf5868728b812125b2c22dc22f95d9ce10a2d2439efb2c9217d724a4e6fa300ce70ffc935bd2dad34369db76a3d6cae6dc873d1736507",
+ "notes": "Log in: the LinkedIn sign-in window now fits the computer's screen and opens maximized (before, the Sign in button was off-screen and the page could not scroll). If the window cannot open the app now says why; falls back to Microsoft Edge when Chrome is missing; clicking Log in again restarts a stuck window."
 }
