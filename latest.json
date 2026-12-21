@@ -1,7 +1,7 @@
 {
- "version": 10,
+ "version": 11,
  "patch": "SMPatch.zip",
- "sha256": "8c423396171b2604a12fc56622d41ae029caa662863da7211f1bf160dfe86103",
- "sig": "bec0eacf3bb1a42daf0bf5868728b812125b2c22dc22f95d9ce10a2d2439efb2c9217d724a4e6fa300ce70ffc935bd2dad34369db76a3d6cae6dc873d1736507",
- "notes": "Log in: the LinkedIn sign-in window now fits the computer's screen and opens maximized (before, the Sign in button was off-screen and the page could not scroll). If the window cannot open the app now says why; falls back to Microsoft Edge when Chrome is missing; clicking Log in again restarts a stuck window."
+ "sha256": "42d6d8b2c92e10b1f099841b88b4231ad0ba69b8a1868d5f448d03286af20701",
+ "sig": "639f2ebb97d847ba034919c4940985d75c09f2394d5e411a6d81a89898a26ebc6e8956f79faa792340b08a4e65ef719ac45d522cd207c9a13ad97445505c3d0f",
+ "notes": "Run now for one client no longer switches daily automation back on (that made every client start right after). Scheduled runs now do nothing when automation is off."
 }
