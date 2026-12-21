@@ -1,7 +1,7 @@
 {
- "version": 12,
+ "version": 13,
  "patch": "SMPatch.zip",
- "sha256": "72e8fd59d54e08bba26562d04f2eb21f03673766b541fff115e47348a532cdab",
- "sig": "9e685e5def389a31da6497415d36bb1a940e240715b1b972cc144b9e6b2aabfc0879a166feb911257b16edea66959f0ebdab4d35e6494dc4ebff85555f9caa0f",
- "notes": "Automation is OFF on a fresh install and never changes by itself. Connections and Posts have their own switches. Schedule chosen clients (same time or one time each) for connections and posting separately. A client already done today asks before running again. Tick clients on the Clients page and run only those."
+ "sha256": "24836f2a51a8662f28b4f6cc6e65216ad87d15a002930ccb2255ac48d190226b",
+ "sig": "c9a58445ae6f4fbd7bd8489787132b77871541b717a7654054a199219da48f4fd942877c11ef0e359c34f60c6bc81712a00ebc90a3e2910ee21b8f0fd5f63b06",
+ "notes": "Posts: every post now shows what happened (waiting, approved, scheduled, posted, failed, time passed) in the Activity log. The approved/scheduled list is gone. New: add a post by hand, clearer result after checking email for new posts."
 }
