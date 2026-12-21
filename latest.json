@@ -1,7 +1,7 @@
 {
- "version": 11,
+ "version": 12,
  "patch": "SMPatch.zip",
- "sha256": "42d6d8b2c92e10b1f099841b88b4231ad0ba69b8a1868d5f448d03286af20701",
- "sig": "639f2ebb97d847ba034919c4940985d75c09f2394d5e411a6d81a89898a26ebc6e8956f79faa792340b08a4e65ef719ac45d522cd207c9a13ad97445505c3d0f",
- "notes": "Run now for one client no longer switches daily automation back on (that made every client start right after). Scheduled runs now do nothing when automation is off."
+ "sha256": "72e8fd59d54e08bba26562d04f2eb21f03673766b541fff115e47348a532cdab",
+ "sig": "9e685e5def389a31da6497415d36bb1a940e240715b1b972cc144b9e6b2aabfc0879a166feb911257b16edea66959f0ebdab4d35e6494dc4ebff85555f9caa0f",
+ "notes": "Automation is OFF on a fresh install and never changes by itself. Connections and Posts have their own switches. Schedule chosen clients (same time or one time each) for connections and posting separately. A client already done today asks before running again. Tick clients on the Clients page and run only those."
 }
