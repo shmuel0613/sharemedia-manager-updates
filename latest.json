@@ -1,7 +1,7 @@
 {
- "version": 20,
+ "version": 21,
  "patch": "SMPatch.zip",
- "sha256": "ffa5e84d94142e81ae471c8d71cf791b09e8d2ad26695edbd83bd1221666c6c3",
- "sig": "a794310f59b67936c0787a815a4e679afd73199324356d19a9347f7f06363c829a6a3b874936e04462359d997dd6ce9c0e810c7ad16ae86f64cbc9e55cd6ff0d",
- "notes": "Approve/Reject now show 'Approving...' at once, dim the card, and confirm with a message."
+ "sha256": "a07dac05de843bcbbb98bd1d73eb0a775b84094ce1b43532efbaaffb2ea7fce9",
+ "sig": "416b1a7c18aa6e253441e1ebcb6d757120b1b75c85f88108064e317f5ca02e68ac0033dcd9328a432919ea8bc9cb4f77412bf95a142030007b408ed520cbbf01",
+ "notes": "Edits to a waiting post are never lost on refresh, plus a Save changes button."
 }
