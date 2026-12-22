@@ -1,7 +1,7 @@
 {
- "version": 25,
+ "version": 26,
  "patch": "SMPatch.zip",
- "sha256": "9f72800f3005d20b0e036b9964bcee5b63d828e9a3e2241278581455aa10a826",
- "sig": "36da768d3ec7def3fd362471cf37a5c3af859c5adabe94c693e99240056bf6c7df103d3a7dd0fdd850dbbe4af63e522f0cb26d02fd0350796ac747dd903d4c0d",
- "notes": "Saved edits are learned at once and applied to the client's other waiting posts."
+ "sha256": "0e4620c8337b01c45135b74aba35d8c6325d7379531e2047c1e531a839499f01",
+ "sig": "c7f9b010a33afbcb9b436e274c08756f7c863f9a8d1f41d92a0ac648ae6cf6c90b4cf0200b41a6bef813c203ac5e058eb1ff0d6eb69fc92cc7819f6e6b62bb02",
+ "notes": "Teach the writer your own rules: guidelines, never-say phrases, always-change wording, sample posts."
 }
