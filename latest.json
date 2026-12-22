@@ -1,7 +1,7 @@
 {
- "version": 24,
+ "version": 25,
  "patch": "SMPatch.zip",
- "sha256": "74b20fafab02e05b44fb1f9f78e75ed25fe57b916685de662df5d8907102d8e9",
- "sig": "5209aefdfdd4d449d2de01b309701d2cc4852b80e83c322004e2c7809f8495ed7f89a1755cf5828ffb88b66a7a4d4aeb4e7c9080df7155ca1889187f94ce6d0d",
- "notes": "An edit now ends the approval streak like a rejection."
+ "sha256": "9f72800f3005d20b0e036b9964bcee5b63d828e9a3e2241278581455aa10a826",
+ "sig": "36da768d3ec7def3fd362471cf37a5c3af859c5adabe94c693e99240056bf6c7df103d3a7dd0fdd850dbbe4af63e522f0cb26d02fd0350796ac747dd903d4c0d",
+ "notes": "Saved edits are learned at once and applied to the client's other waiting posts."
 }
