@@ -1,7 +1,7 @@
 {
- "version": 26,
+ "version": 27,
  "patch": "SMPatch.zip",
- "sha256": "0e4620c8337b01c45135b74aba35d8c6325d7379531e2047c1e531a839499f01",
- "sig": "c7f9b010a33afbcb9b436e274c08756f7c863f9a8d1f41d92a0ac648ae6cf6c90b4cf0200b41a6bef813c203ac5e058eb1ff0d6eb69fc92cc7819f6e6b62bb02",
- "notes": "Teach the writer your own rules: guidelines, never-say phrases, always-change wording, sample posts."
+ "sha256": "b25e76219f5cd737164480be62102edf88564ea675356068d48f1837ba66769f",
+ "sig": "509c53eafca46b7d24393174338d686ad14d75116391734ede10d21b32fc2a1c9679b0ecba060636ef1a75d3bad43ac0d6465e5117ee9144e080d303df05370e",
+ "notes": "AI writer never proposes a post that uses a never-say word: it replaces such drafts."
 }
