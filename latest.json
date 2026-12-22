@@ -1,7 +1,7 @@
 {
- "version": 14,
+ "version": 15,
  "patch": "SMPatch.zip",
- "sha256": "3ac0ee309b04dda4e24932397f345646438958dc3bc30c4f6f6fd6c8ce583dc5",
- "sig": "5436cb2d23e7a4b213c6dbbf9aecae21392047d1fe6d754f0761a3e56a61ffc9910a6dfa557e9da68294ea61c847263c9a599e8a1e62c887ed0e245a7cb83603",
- "notes": "Posts: new 'Write new posts with AI' button (needs your Anthropic key in Settings > Posts). Every AI post waits for your approval. Forms no longer clear while you type."
+ "sha256": "ae4245a5e4f22110982e2bb1fdb9732a484bfd4d16dc1dd954c77629ad8874a8",
+ "sig": "1bc0ff183aeb560c7767b595d2ba1e099e5dfdd3f1f25f694385fccff687ba99c9104e209b3543f3be1cfd681765e9d0623e0aa1bc7ff8e37586e7eeb529640b",
+ "notes": "AI post writer setup: Get my key button, 3-step checklist, and the key is checked as soon as it is saved."
 }
