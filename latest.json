@@ -1,7 +1,7 @@
 {
- "version": 18,
+ "version": 19,
  "patch": "SMPatch.zip",
- "sha256": "b21ca738af81dcd49e0641e17da7cb9d2cb5aead4a060049e87b122ee7141edb",
- "sig": "85393f90e930d21023801ee4be8abd64a4a4be06bf7a2e3ee156238b4b305aee7382960a3532858249b4cccd240abe7902abe5599cc0cd620007cabc4b59cf0b",
- "notes": "Earned-trust auto-approval per client (every part is a switch), approval streak dials, pull-back for auto-approved posts. Posts waiting for approval show in full; Edit fixed."
+ "sha256": "1243a16fdc9b7c28093ee4050300810682c31a7bba18eb07df3a57b8a0165ea4",
+ "sig": "e26f50892701f4f0e6690250b7d4b5c27ee1d3022dfe065a0d575327c94a60cb51e9cbbebfe126f557269289844b37b2d9547eed5a95da9b836a32db60c53a0a",
+ "notes": "Posts waiting for approval: most of the card is the post; buttons and date are one slim line on top; bigger text and editor."
 }
