@@ -1,7 +1,7 @@
 {
- "version": 21,
+ "version": 22,
  "patch": "SMPatch.zip",
- "sha256": "a07dac05de843bcbbb98bd1d73eb0a775b84094ce1b43532efbaaffb2ea7fce9",
- "sig": "416b1a7c18aa6e253441e1ebcb6d757120b1b75c85f88108064e317f5ca02e68ac0033dcd9328a432919ea8bc9cb4f77412bf95a142030007b408ed520cbbf01",
- "notes": "Edits to a waiting post are never lost on refresh, plus a Save changes button."
+ "sha256": "0f1c954381baa8969ee9c5720c3f90f6fbfb77c9ef1e23a59eb5146123e1e053",
+ "sig": "40a738e4ae25e31bb99d10190bd0a4994c83ca62aa38132f10778c5f0543fe2ee2a53f34cce278895ead7e9ffe56c0e91f6b0b4cd40068ca276516ec08605701",
+ "notes": "Edit again: reopen approved or scheduled posts for review and editing."
 }
