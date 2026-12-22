@@ -1,7 +1,7 @@
 {
- "version": 19,
+ "version": 20,
  "patch": "SMPatch.zip",
- "sha256": "1243a16fdc9b7c28093ee4050300810682c31a7bba18eb07df3a57b8a0165ea4",
- "sig": "e26f50892701f4f0e6690250b7d4b5c27ee1d3022dfe065a0d575327c94a60cb51e9cbbebfe126f557269289844b37b2d9547eed5a95da9b836a32db60c53a0a",
- "notes": "Posts waiting for approval: most of the card is the post; buttons and date are one slim line on top; bigger text and editor."
+ "sha256": "ffa5e84d94142e81ae471c8d71cf791b09e8d2ad26695edbd83bd1221666c6c3",
+ "sig": "a794310f59b67936c0787a815a4e679afd73199324356d19a9347f7f06363c829a6a3b874936e04462359d997dd6ce9c0e810c7ad16ae86f64cbc9e55cd6ff0d",
+ "notes": "Approve/Reject now show 'Approving...' at once, dim the card, and confirm with a message."
 }
