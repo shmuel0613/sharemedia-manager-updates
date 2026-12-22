@@ -1,7 +1,7 @@
 {
- "version": 15,
+ "version": 16,
  "patch": "SMPatch.zip",
- "sha256": "ae4245a5e4f22110982e2bb1fdb9732a484bfd4d16dc1dd954c77629ad8874a8",
- "sig": "1bc0ff183aeb560c7767b595d2ba1e099e5dfdd3f1f25f694385fccff687ba99c9104e209b3543f3be1cfd681765e9d0623e0aa1bc7ff8e37586e7eeb529640b",
- "notes": "AI post writer setup: Get my key button, 3-step checklist, and the key is checked as soon as it is saved."
+ "sha256": "a1b2c216bdbf8dff17fc47583388da0f9f0caef3b1d648c1b0249815f259c978",
+ "sig": "81bcb78d7416abcb9ef5beeea6a50e3ee93d69b458e347ae13c9498dd7c2f71c8dd2641dd7192bba07cadb2e9fecae0a50d8698f703382d1f5520deba343cc0f",
+ "notes": "AI post writer: tick one, several or all clients."
 }
