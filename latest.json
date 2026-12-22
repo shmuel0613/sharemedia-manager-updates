@@ -1,7 +1,7 @@
 {
- "version": 23,
+ "version": 24,
  "patch": "SMPatch.zip",
- "sha256": "f8d259ee92be96f6c6a5fe21764baf23de65ceb0b9d797e6075cee0b7b2d44d4",
- "sig": "ba5bfefd7838af80f05d971ebc8254316a33c4f3065967f9055b3cd35571343e0ee824b8d4960999aff14e403fce386c17414e3b53b832f7e3b2d10ebb677001",
- "notes": "Fixes the stretched Schedule all approved button; Save changes also in the post card header."
+ "sha256": "74b20fafab02e05b44fb1f9f78e75ed25fe57b916685de662df5d8907102d8e9",
+ "sig": "5209aefdfdd4d449d2de01b309701d2cc4852b80e83c322004e2c7809f8495ed7f89a1755cf5828ffb88b66a7a4d4aeb4e7c9080df7155ca1889187f94ce6d0d",
+ "notes": "An edit now ends the approval streak like a rejection."
 }
