@@ -1,7 +1,7 @@
 {
- "version": 22,
+ "version": 23,
  "patch": "SMPatch.zip",
- "sha256": "0f1c954381baa8969ee9c5720c3f90f6fbfb77c9ef1e23a59eb5146123e1e053",
- "sig": "40a738e4ae25e31bb99d10190bd0a4994c83ca62aa38132f10778c5f0543fe2ee2a53f34cce278895ead7e9ffe56c0e91f6b0b4cd40068ca276516ec08605701",
- "notes": "Edit again: reopen approved or scheduled posts for review and editing."
+ "sha256": "f8d259ee92be96f6c6a5fe21764baf23de65ceb0b9d797e6075cee0b7b2d44d4",
+ "sig": "ba5bfefd7838af80f05d971ebc8254316a33c4f3065967f9055b3cd35571343e0ee824b8d4960999aff14e403fce386c17414e3b53b832f7e3b2d10ebb677001",
+ "notes": "Fixes the stretched Schedule all approved button; Save changes also in the post card header."
 }
