@@ -1,7 +1,7 @@
 {
- "version": 16,
+ "version": 18,
  "patch": "SMPatch.zip",
- "sha256": "a1b2c216bdbf8dff17fc47583388da0f9f0caef3b1d648c1b0249815f259c978",
- "sig": "81bcb78d7416abcb9ef5beeea6a50e3ee93d69b458e347ae13c9498dd7c2f71c8dd2641dd7192bba07cadb2e9fecae0a50d8698f703382d1f5520deba343cc0f",
- "notes": "AI post writer: tick one, several or all clients."
+ "sha256": "b21ca738af81dcd49e0641e17da7cb9d2cb5aead4a060049e87b122ee7141edb",
+ "sig": "85393f90e930d21023801ee4be8abd64a4a4be06bf7a2e3ee156238b4b305aee7382960a3532858249b4cccd240abe7902abe5599cc0cd620007cabc4b59cf0b",
+ "notes": "Earned-trust auto-approval per client (every part is a switch), approval streak dials, pull-back for auto-approved posts. Posts waiting for approval show in full; Edit fixed."
 }
