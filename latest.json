@@ -1,7 +1,7 @@
 {
- "version": 27,
+ "version": 28,
  "patch": "SMPatch.zip",
- "sha256": "b25e76219f5cd737164480be62102edf88564ea675356068d48f1837ba66769f",
- "sig": "509c53eafca46b7d24393174338d686ad14d75116391734ede10d21b32fc2a1c9679b0ecba060636ef1a75d3bad43ac0d6465e5117ee9144e080d303df05370e",
- "notes": "AI writer never proposes a post that uses a never-say word: it replaces such drafts."
+ "sha256": "a63e6c389f28b30f8b2c94fc11fe8f9cc98c81234a5fdf996edc1087d2910a25",
+ "sig": "a51c7f5e9bc685d69947ca617822fe317d4d1d708be8bc0fa09be9c18fc64916d112a03eb4eb757dcf000cf4ad52bb43a4ef8b0c50e4245d2c4a3461e78dd00f",
+ "notes": "Approved connections now send on the spot; Post now button; the 9:30 daily-run display is gone."
 }
