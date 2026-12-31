@@ -1,7 +1,1 @@
-{
- "version": 30,
- "patch": "SMPatch.zip",
- "sha256": "5ccc311fd758ac4a04a8f1f4b01bc068ef071f9ff5ee3fe062ee0f176a5bffc4",
- "sig": "58575f2b33b87d9aeb554c64633391ea098fdcd829ab5edf649aff85e5cde7effa08f348cf794a2d9983c304bb1e580b3b7531e0bf60fea5ebebded75f3a920d",
- "notes": "Approve & send no longer waits through every client; Working shows live progress."
-}
+{"version": 31, "patch": "SMPatch.zip", "sha256": "fc1cb9733c4b192ec870bef8d1212c2fa4e741b8552771ffdcd97d410b99b1ad", "sig": "05b84eb688550c56898bcea32718670900de405027ce652e4749e264ba2f2c7cdcb3dacc1ca97c07beb0525f11be40b65cab0c9f8e8d305adbb896024e5f1908", "notes": "Never gets stuck on LinkedIn's 'enter their email' popup: skips that person and moves on to the next."}
