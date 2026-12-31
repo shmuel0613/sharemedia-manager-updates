@@ -1,7 +1,7 @@
 {
- "version": 29,
+ "version": 30,
  "patch": "SMPatch.zip",
- "sha256": "742f35b799d783031b7d983c1bb49c573d895ec973f9c552cbc88a9887646f8c",
- "sig": "28cb0dbf0faf2486ec51947d7e1186c3cd861c7f1c2fe02d818878f3795e789d53e9d4c15bf9749a4f3a50a99d2dcb77e04d8722600d6e17e9a86d92f4e3a10d",
- "notes": "Run anyway now really runs; Run now explains when people are waiting for approval."
+ "sha256": "5ccc311fd758ac4a04a8f1f4b01bc068ef071f9ff5ee3fe062ee0f176a5bffc4",
+ "sig": "58575f2b33b87d9aeb554c64633391ea098fdcd829ab5edf649aff85e5cde7effa08f348cf794a2d9983c304bb1e580b3b7531e0bf60fea5ebebded75f3a920d",
+ "notes": "Approve & send no longer waits through every client; Working shows live progress."
 }
